@@ -1,0 +1,109 @@
+.start {
+
+  margin: 0 auto;
+  min-height: 100vh;
+  background: linear-gradient(
+    100deg,
+    #e5e5e5 0%,
+    #e5e5e5 45%,
+    #000 45%,
+    #000 100%
+  );
+}
+
+.logoo img{
+    margin-top: 100px;
+    margin-left: 250px;
+    weight: 80px; 
+    height: 50px;   
+}
+
+.logo {
+    display: flex;
+}
+
+.about {
+    display: flex;
+    gap: 70px;
+    margin-top: 80px;
+    margin-left: 700px;
+}
+
+.aboutme{
+    height: 50px;
+    width: 150px;
+    font-size: 15px;
+    font-weight: 300;
+    color: white;
+    background-color: #000;
+    border: none;
+}
+
+.contact {
+    height: 50px;
+    font-weight: 600;
+    width: 150px;
+    border-radius: 50px;
+}
+
+.i{
+    margin-top: 200px;
+    margin-left: 380px;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.name {
+    margin-left: 300px;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.work  {
+    color: #909090;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.logo2 img {
+    height: 30px;
+    width: 30px;
+}
+
+.logo2 {
+    display: flex;
+    gap: 30px;
+    margin-left: 300px;
+}
+
+.it{
+    background-color: #1D1D1D;
+    display: flex;
+}
+
+.ittext h1{
+    margin-left: 100px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #e5e5e5;
+}
+
+.nothing{
+    margin-left: 100px;
+    margin-right: 800px;
+    color: white;
+    font-weight: 100;
+    font-size: 10px;
+}
+
+.read {
+    margin-left: 100px;
+    color: white;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.itlogo img{
+    width: 500px;
+    height: 500px;
+}
